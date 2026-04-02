@@ -78,26 +78,11 @@ Users can search destinations, browse categories, and preview locations on an in
 
 ### Flights, Hotels, and Itinerary Section
 The planner includes itinerary generation as well as forms for searching flights and hotels.
-
-<img width="1670" height="957" alt="Screenshot 2026-04-02 163416" src="https://github.com/user-attachments/assets/b0fc7cc5-1457-4f1e-926b-20b10b0152c6" />
+<img width="495" height="305" alt="Screenshot 2026-04-02 164222" src="https://github.com/user-attachments/assets/de8f2966-99a8-49df-b9bd-388d331bd846" />
 
 ---
 
 ## Architecture Overview
+<img width="1024" height="1536" alt="uml diagram" src="https://github.com/user-attachments/assets/5f088a80-1e27-4d46-a67e-ae43e4c3fd05" />
 
-```text
-User
-  ↓
-Travel Planner Frontend
-  ↓
-Destination Search
-  ↓
-Attractions Data + Map Display
-  ↓
-Suggested Itinerary Generator
-  ↓
-Flight Search Module
-  ↓
-Hotel Search Module
-  ↓
-Unified Travel Dashboard
+
